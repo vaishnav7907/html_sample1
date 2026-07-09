@@ -1,0 +1,36 @@
+.son3{
+    color: rgb(19, 199, 19);
+}.sonn{
+    color: gray;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    
+    flex-wrap: wrap;
+    align-content: space-around;
+
+}
+.father{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+
+
+}
+.father2{
+    margin: 10px;
+}
+
+
+.son{
+    padding: 5px;
+}
+
+
+.son2{
+    padding: 5px;
+    color: black;
+    margin-left:-5px;
+}
+

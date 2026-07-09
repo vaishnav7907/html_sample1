@@ -1,0 +1,93 @@
+ .you{
+                color: violet ;
+                background-color: black;
+            }
+            .uu{
+                color: aqua;
+                background-color: black;
+            }
+
+            #jj{
+                color: blue;
+                background-color: black;
+            }
+            h2{
+                color: blueviolet;
+                background-color: black;
+            }
+            .card{
+                
+                padding: 10px;
+            }
+            /* .bar{
+                
+              
+                border: 3px solid slategrey;
+                margin-right: 1000;
+            } */
+           
+            .cardgoupitems1{
+                font-family:sans-serif ;
+                border: 1px solid slategrey;
+                margin-right: 1000px;
+                text-align:left;
+                margin-left: -40;
+                list-style: none;
+                padding: 11px;
+                border-spacing: 10px;
+            }
+            .nn22{
+                font-family:sans-serif ;
+                border: 1px solid slategrey;
+                margin-right: 1000px;
+                text-align:left;
+                margin-left: -40;
+                list-style: none;
+                padding: 11px;
+                border-spacing: 10px;
+
+            }
+
+
+            .done{
+                font-family:sans-serif ;
+                border: 1px solid slategrey;
+                margin-right: 1000px;
+                text-align:left;
+                margin-left: -40;
+                list-style: none;
+                border-bottom-left-radius: 5px ;
+                border-bottom-right-radius:5px ;
+                padding: 11px;
+                border-spacing: 10px;
+
+            }
+                
+                
+                
+
+            
+            .cardheading{
+                
+                font-family:sans-serif ;
+                border: 1px solid slategrey ;
+                margin-right: 1000px;
+                text-align:left;
+                margin-bottom:-16px ;
+                border-top-left-radius: 5px;
+                border-top-right-radius: 5px;
+                padding: 11px;
+                border-spacing: 10px;
+                /* border-bottom-width: 10px; */
+            }
+                
+            
+            /* .cardlist{
+                border: 3px solid slategrey;
+                margin-right: 1000px;
+                margin-top: -2px;
+
+            } */
+
+    
+            

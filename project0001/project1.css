@@ -1,0 +1,191 @@
+.firstinterface {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px;
+    flex-wrap: wrap;
+
+
+}
+
+.imagename {
+    font-family: sans-serif;
+    font-size: 25px;
+    margin-left: 1px;
+
+}
+
+.img1 {
+    height: auto;
+    width: 100%;
+
+}
+
+
+
+/* second */
+.secondinterface {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.heading {
+    color: rgb(20, 102, 150);
+    font-size: 37px;
+}
+
+.para1 {
+    margin-top: 30px;
+    font-family: sans-serif;
+}
+
+.content1 {
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.btnn {
+    width: 100px;
+    margin-top: 30px;
+}
+
+
+/* third */
+
+.thirdinterface {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+.para2 {
+    font-size: 18px;
+    font-family: sans-serif
+}
+
+
+
+/* 
+fourth */
+
+.heading22 {
+    color: rgb(20, 102, 150);
+    text-align: center;
+}
+
+.para3 {
+    text-align: center;
+}
+
+.content3 {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+/* three */
+
+.threeimg {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+}
+
+.parasm {
+    text-align: center;
+}
+
+
+
+
+/* fifth */
+
+.heading00 {
+    color: rgb(20, 102, 150);
+
+}
+
+.para00 {
+    text-align: center;
+}
+
+.fifthinterface {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+
+.div1 {
+    width: 380px;
+    height: 450px;
+    background-color: #F3F4F8;
+    border-radius: 13px;
+
+}
+
+.threediv {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.divpara {
+    padding: 40px;
+}
+
+.hh {
+    color: #006391A8;
+
+}
+
+
+/* sixth */
+
+.sixthinterface {
+
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 50px;
+    
+}
+
+.footer1{
+    width: 100%;
+    height: 300px;
+    margin-top: 70px;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 60px;
+}
+
+.ullist{
+    color: white;
+}
+
+.ul1{
+    list-style: none;
+}
+.rectangle{
+    width: 100%;
+    height: 100%;
+} 
+
+
+
+

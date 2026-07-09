@@ -1,0 +1,18 @@
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    /* flex-direction: column; */
+    
+}
+
+ 
+
+.card-image{
+    height: 400px;
+}
+.card{
+    margin-top: 7px;
+}
+.iii{
+    background-color: rgb(31, 11, 11);
+}
